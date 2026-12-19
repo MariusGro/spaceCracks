@@ -2,13 +2,14 @@ extends Entity
 
 class_name Spaceship
 
-const PROJECTILE: PackedScene = preload("res://Scenes/laser.tscn")
+const PROJECTILE: PackedScene = preload("uid://cel7ox8tmu8cq")
+const EMPTY_PARTICLE: Texture2D = preload("uid://dsp7mh3ehod3a")
 
 @export var max_health: int = 10
 @export var speed: int = 100
 @export var fire_interval: float = 1.0
 @export var projectile_speed: int = 50
-@export var projectile_sprite: Texture2D = preload("res://Art/laser_empty_particle.png")
+@export var projectile_sprite: Texture2D = EMPTY_PARTICLE
 @export var projectile_group: String = "None"
 @export var projectile_x_correction: int = 0
 @export var projectile_y_correction: int = 0
@@ -85,7 +86,7 @@ func fire() -> void:
 	fire_cooldown.start()
 
 
-## Clanker code
+## This function was written by AI. It does a flash effect on the calling node.
 func flash(times: int, flash_time: float, color: Color) -> void:
 	var tween = create_tween()
 	tween.set_parallel(false)

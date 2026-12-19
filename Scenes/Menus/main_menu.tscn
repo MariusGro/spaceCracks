@@ -1,12 +1,12 @@
 [gd_scene format=3 uid="uid://g0blx63i5t5p"]
 
-[ext_resource type="Theme" uid="uid://6g1vei00t7lh" path="res://Art/Themes/space_ui.tres" id="1_38aua"]
+[ext_resource type="Theme" uid="uid://6g1vei00t7lh" path="res://Art/GUI/space_ui.tres" id="1_38aua"]
 [ext_resource type="Script" uid="uid://cohy5m7kfbqsv" path="res://Scripts/Menu-Scripts/MainMenu.gd" id="1_pha2q"]
 [ext_resource type="Shader" uid="uid://dpoftjb7c5wly" path="res://Shaders/code_scroll.gdshader" id="2_aur2u"]
-[ext_resource type="Texture2D" uid="uid://cet48y8dgv8ck" path="res://Art/UI/code_background_v2.png" id="3_5wi6m"]
-[ext_resource type="Texture2D" uid="uid://biayqa2o5cfe2" path="res://Art/UI/cracks_background_v2.png" id="4_5wi6m"]
+[ext_resource type="Texture2D" uid="uid://cet48y8dgv8ck" path="res://Art/GUI/Background/code_background_v2.png" id="3_5wi6m"]
+[ext_resource type="Texture2D" uid="uid://biayqa2o5cfe2" path="res://Art/GUI/Background/cracks_background_v2.png" id="4_5wi6m"]
 [ext_resource type="Shader" uid="uid://b3yxky6qphfoc" path="res://Shaders/star_movement.gdshader" id="5_neey8"]
-[ext_resource type="Texture2D" uid="uid://dribcnenkk332" path="res://Art/UI/stars_transparent_background.png" id="6_4fgt5"]
+[ext_resource type="Texture2D" uid="uid://dribcnenkk332" path="res://Art/GUI/Background/stars_transparent_background.png" id="6_4fgt5"]
 [ext_resource type="Shader" uid="uid://dnmkmgtn6oiv2" path="res://Shaders/glitch_effect.gdshader" id="7_4fgt5"]
 [ext_resource type="PackedScene" uid="uid://h6llsckt3yjx" path="res://Scenes/Menus/settings_menu.tscn" id="9_j4kqa"]
 

@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://m6uhnnw2r8q6"]
 
 [ext_resource type="PackedScene" uid="uid://075a72iqy3ag" path="res://Scenes/spaceship.tscn" id="1_vgqql"]
-[ext_resource type="Texture2D" uid="uid://bld114qldask0" path="res://Art/spaceship.png" id="2_6t5aa"]
-[ext_resource type="Texture2D" uid="uid://d3c2oinumpdh0" path="res://Art/laser_red_particle.png" id="2_fkybt"]
+[ext_resource type="Texture2D" uid="uid://bld114qldask0" path="res://Art/Sprites/spaceship.png" id="2_6t5aa"]
+[ext_resource type="Texture2D" uid="uid://d3c2oinumpdh0" path="res://Art/Sprites/Laser/laser_red_particle.png" id="2_fkybt"]
 [ext_resource type="Script" uid="uid://cqmtblv7uyu60" path="res://Scripts/Player.gd" id="2_vgqql"]
-[ext_resource type="Texture2D" uid="uid://dn13o1yb38lme" path="res://Art/UI/fill_green.png" id="5_x3wgy"]
+[ext_resource type="Texture2D" uid="uid://dn13o1yb38lme" path="res://Art/GUI/ProgressBar/fill_green.png" id="5_x3wgy"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_x3wgy"]
 size = Vector2(8, 18)
@@ -14,10 +14,8 @@ size = Vector2(8, 18)
 
 [node name="Player" unique_id=1117742302 instance=ExtResource("1_vgqql")]
 script = ExtResource("2_vgqql")
-speed = 150
-acceleration = 5.0
-friction = 5.0
 max_health = 100
+speed = 150
 projectile_speed = 400
 projectile_sprite = ExtResource("2_fkybt")
 projectile_group = "Player_projectile"
@@ -27,6 +25,8 @@ harmful_groups = Dictionary[String, int]({
 "Enemy": 10,
 "Enemy_projectile": 1
 })
+acceleration = 5.0
+friction = 5.0
 
 [node name="Sprite" parent="." index="0" unique_id=1848830272]
 texture = ExtResource("2_6t5aa")

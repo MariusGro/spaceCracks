@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://h6llsckt3yjx"]
 
-[ext_resource type="Theme" uid="uid://6g1vei00t7lh" path="res://Art/Themes/space_ui.tres" id="1_un4yt"]
+[ext_resource type="Theme" uid="uid://6g1vei00t7lh" path="res://Art/GUI/space_ui.tres" id="1_un4yt"]
 [ext_resource type="FontFile" uid="uid://beyh0g1o1lu6o" path="res://Art/Fonts/hopePlodeNostalg.ttf" id="2_17muo"]
 [ext_resource type="Script" uid="uid://cey7ylkbae4j0" path="res://Scripts/Menu-Scripts/settings_menu.gd" id="2_bmgoi"]
-[ext_resource type="Texture2D" uid="uid://bp12ofbm5cfye" path="res://Art/UI/Icons/speaker_icon.png" id="2_ojbgt"]
-[ext_resource type="Texture2D" uid="uid://cc1tvr1nigly0" path="res://Art/UI/Icons/note_icon.png" id="3_17muo"]
-[ext_resource type="Texture2D" uid="uid://cvmgw7awekfkx" path="res://Art/UI/Icons/spark_icon.png" id="4_bmgoi"]
+[ext_resource type="Texture2D" uid="uid://bp12ofbm5cfye" path="res://Art/GUI/Icons/speaker_icon.png" id="2_ojbgt"]
+[ext_resource type="Texture2D" uid="uid://cc1tvr1nigly0" path="res://Art/GUI/Icons/note_icon.png" id="3_17muo"]
+[ext_resource type="Texture2D" uid="uid://cvmgw7awekfkx" path="res://Art/GUI/Icons/spark_icon.png" id="4_bmgoi"]
 [ext_resource type="Script" uid="uid://co7i3egtfmxjp" path="res://Scripts/Menu-Scripts/audio_controll.gd" id="4_vgtnp"]
 
 [node name="Settings Menu" type="CanvasLayer" unique_id=684832870]

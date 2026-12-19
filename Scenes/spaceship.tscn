@@ -2,7 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://cg8epa0ruwdsc" path="res://Scenes/entity.tscn" id="1_5ajj3"]
 [ext_resource type="Script" uid="uid://cdrjaxlgpkg8b" path="res://Scripts/spaceship.gd" id="2_1hcmv"]
-[ext_resource type="Texture2D" uid="uid://dsp7mh3ehod3a" path="res://Art/laser_empty_particle.png" id="3_iohgh"]
+[ext_resource type="Texture2D" uid="uid://dsp7mh3ehod3a" path="res://Art/Sprites/Laser/laser_empty_particle.png" id="3_iohgh"]
 [ext_resource type="PackedScene" uid="uid://cwgsipactuh2q" path="res://Scenes/health_bar.tscn" id="4_iohgh"]
 
 [node name="Spaceship" unique_id=1117742302 instance=ExtResource("1_5ajj3")]

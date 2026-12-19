@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b1m6nx3lp8rf"]
 
 [ext_resource type="PackedScene" uid="uid://m6uhnnw2r8q6" path="res://Scenes/player.tscn" id="2_pu3va"]
-[ext_resource type="Texture2D" uid="uid://dounsi4xc354l" path="res://Art/Space_background-Sheet.png" id="4_bb2iq"]
+[ext_resource type="Texture2D" uid="uid://dounsi4xc354l" path="res://Art/Sprites/Level_backgrounds/Space_background-Sheet.png" id="4_bb2iq"]
 [ext_resource type="Script" uid="uid://dllh6fqac8nxu" path="res://Scripts/Camera.gd" id="4_mgc0q"]
 [ext_resource type="PackedScene" uid="uid://b52bwnoheqr0o" path="res://Scenes/enemy.tscn" id="5_mgc0q"]
 [ext_resource type="PackedScene" uid="uid://ckk1k7d7t8wan" path="res://Scenes/Menus/pause_menu.tscn" id="6_bb2iq"]
@@ -150,53 +150,53 @@ script = ExtResource("4_mgc0q")
 
 [node name="Enemy" parent="." unique_id=714749905 instance=ExtResource("5_mgc0q")]
 position = Vector2(62, -45)
+max_health = 20
+speed = 50
+projectile_speed = 150
 enemy_mode = 3
 fire_enabled = true
 patrol_radius = 300
 target_offset = Vector2(25, -150)
-max_health = 20
-speed = 50
-projectile_speed = 150
 
 [node name="Enemy2" parent="." unique_id=1205610921 instance=ExtResource("5_mgc0q")]
 position = Vector2(-64, -130)
+max_health = 20
+speed = 50
+fire_interval = 0.5
+projectile_speed = 150
 enemy_mode = 3
 fire_enabled = true
 patrol_radius = 300
 target_offset = Vector2(0, -150)
-max_health = 20
-speed = 50
-fire_interval = 0.5
-projectile_speed = 150
 
 [node name="Enemy3" parent="." unique_id=824229176 instance=ExtResource("5_mgc0q")]
 position = Vector2(-158, -67)
+max_health = 20
+speed = 50
+projectile_speed = 150
 enemy_mode = 3
 fire_enabled = true
 patrol_radius = 300
 target_offset = Vector2(-25, -150)
-max_health = 20
-speed = 50
-projectile_speed = 150
 
 [node name="Enemy4" parent="." unique_id=651116879 instance=ExtResource("5_mgc0q")]
 position = Vector2(208, -48)
+fire_interval = 2.0
+projectile_speed = 150
 enemy_mode = 2
 fire_enabled = true
 patrol_radius = 300
 target_offset = Vector2(0, 0)
-fire_interval = 2.0
-projectile_speed = 150
 
 [node name="Enemy5" parent="." unique_id=563569883 instance=ExtResource("5_mgc0q")]
 position = Vector2(0, -230)
+max_health = 20
+speed = 50
+fire_interval = 0.5
 enemy_mode = 1
 fire_enabled = true
 patrol_radius = 250
 target_offset = Vector2(0, 0)
-max_health = 20
-speed = 50
-fire_interval = 0.5
 
 [node name="PauseMenu" parent="." unique_id=115891806 instance=ExtResource("6_bb2iq")]
 

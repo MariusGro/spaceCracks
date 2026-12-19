@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://dx5mv78bdedj5"]
 
-[ext_resource type="Texture2D" uid="uid://ccybnsogxu1v2" path="res://Art/Space_background.png" id="1_d1wfq"]
+[ext_resource type="Texture2D" uid="uid://ccybnsogxu1v2" path="res://Art/Sprites/Level_backgrounds/Space_background.png" id="1_d1wfq"]
 [ext_resource type="Shader" uid="uid://brtdr6n0oodiq" path="res://Shaders/Scroll.gdshader" id="1_e16ae"]
 [ext_resource type="FontFile" uid="uid://beyh0g1o1lu6o" path="res://Art/Fonts/hopePlodeNostalg.ttf" id="2_blcns"]
-[ext_resource type="Theme" uid="uid://6g1vei00t7lh" path="res://Art/Themes/space_ui.tres" id="16_fpdsf"]
+[ext_resource type="Theme" uid="uid://6g1vei00t7lh" path="res://Art/GUI/space_ui.tres" id="16_fpdsf"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_p8qnd"]
 shader = ExtResource("1_e16ae")
