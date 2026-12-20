@@ -5,7 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://dcu7h0a2qhx7k" path="res://Art/GUI/ProgressBar/fill_red.png" id="3_wjrfg"]
 [ext_resource type="Script" uid="uid://crpq3h3u38py2" path="res://Scripts/HealthBar.gd" id="4_wjrfg"]
 
-[node name="Health Bar" type="TextureProgressBar" unique_id=1530227510]
+[node name="HealthBar" type="TextureProgressBar" unique_id=1530227510]
 offset_left = -16.0
 offset_top = -16.0
 offset_right = 16.0

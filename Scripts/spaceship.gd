@@ -17,8 +17,6 @@ const EMPTY_PARTICLE: Texture2D = preload("uid://dsp7mh3ehod3a")
 @export var damage_color: Color = Color.WHITE
 @export var harmful_groups: Dictionary[String, int] = {}
 
-
-@onready var health_bar: HealthBar = $"Health Bar"
 @onready var fire_cooldown: Timer = $"Fire Cooldown"
 
 var health: int = 1

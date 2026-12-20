@@ -1,15 +1,20 @@
 [gd_scene format=3 uid="uid://cg8epa0ruwdsc"]
 
 [ext_resource type="Script" uid="uid://bqqq3yw7ldbj4" path="res://Scripts/Entity.gd" id="1_hsfu5"]
+[ext_resource type="PackedScene" uid="uid://cwgsipactuh2q" path="res://Scenes/health_bar.tscn" id="2_l7g7l"]
 
 [node name="Entity" type="CharacterBody2D" unique_id=1117742302]
 script = ExtResource("1_hsfu5")
 
-[node name="Sprite" type="Sprite2D" parent="." unique_id=1848830272]
+[node name="Sprite" type="Sprite2D" parent="." unique_id=215809688]
 
-[node name="Physics Shape" type="CollisionShape2D" parent="." unique_id=35956170]
+[node name="PhysicsShape" type="CollisionShape2D" parent="." unique_id=1462793022]
 disabled = true
 
-[node name="Hitbox" type="Area2D" parent="." unique_id=1253633465]
+[node name="Hitbox" type="Area2D" parent="." unique_id=1147636964]
 
-[node name="Hitbox Shape" type="CollisionShape2D" parent="Hitbox" unique_id=1057562953]
+[node name="HitboxShape" type="CollisionShape2D" parent="Hitbox" unique_id=545986083]
+
+[node name="HealthBar" parent="." unique_id=1530227510 instance=ExtResource("2_l7g7l")]
+offset_top = 0.0
+offset_bottom = 32.0
