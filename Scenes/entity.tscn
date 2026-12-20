@@ -18,3 +18,5 @@ disabled = true
 [node name="HealthBar" parent="." unique_id=1530227510 instance=ExtResource("2_l7g7l")]
 offset_top = 0.0
 offset_bottom = 32.0
+
+[connection signal="area_entered" from="Hitbox" to="." method="_on_hitbox_area_entered"]
