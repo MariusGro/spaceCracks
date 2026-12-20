@@ -21,7 +21,7 @@ projectile_sprite = ExtResource("3_287tu")
 projectile_group = "Enemy_projectile"
 projectile_y_correction = 11
 projectile_direction = Vector2(0, 1)
-damage_color = Color(3.169914, 3.2944162, 3.0080616, 1)
+damage_color = Color(3.17, 3.294, 3.008, 1)
 harmful_groups = Dictionary[String, int]({
 "Player_projectile": 1
 })

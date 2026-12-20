@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://cg8epa0ruwdsc" path="res://Scenes/entity.tscn" id="1_0tomg"]
 [ext_resource type="Texture2D" uid="uid://bsra5dyjg6eyd" path="res://Art/Sprites/Asteroids/Asteroid_01.png" id="2_a2bka"]
+[ext_resource type="Texture2D" uid="uid://b1gr7gj1ygo71" path="res://Art/GUI/ProgressBar/fill_gray.png" id="3_rvlwq"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_bi0dy"]
 size = Vector2(14, 18)
@@ -10,6 +11,7 @@ size = Vector2(14, 18)
 size = Vector2(14, 18)
 
 [node name="Asteroid" unique_id=1117742302 instance=ExtResource("1_0tomg")]
+damage_color = Color(3.17, 3.294, 3.008, 1)
 harmful_groups = Dictionary[String, int]({
 "Player_projectile": 1
 })
@@ -28,3 +30,4 @@ shape = SubResource("RectangleShape2D_rfhhd")
 [node name="HealthBar" parent="." index="3" unique_id=1530227510]
 offset_top = -31.0
 offset_bottom = 1.0
+texture_progress = ExtResource("3_rvlwq")
