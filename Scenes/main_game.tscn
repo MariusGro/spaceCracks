@@ -209,5 +209,5 @@ autoplay = "default"
 frame_progress = 0.55914295
 metadata/_edit_lock_ = true
 
-[node name="Asteroid" parent="." unique_id=1663807489 instance=ExtResource("6_18r40")]
-position = Vector2(-32, -24)
+[node name="Asteroid" parent="." unique_id=1677613897 instance=ExtResource("6_18r40")]
+position = Vector2(-29, -17)
