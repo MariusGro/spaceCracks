@@ -125,6 +125,9 @@ animations = [{
 "speed": 4.0
 }]
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bi0dy"]
+size = Vector2(12, 12)
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_jruf5"]
 size = Vector2(12, 12)
 
@@ -137,6 +140,9 @@ harmful_groups = Dictionary[String, int]({
 
 [node name="AnimatedSprite2D" parent="." index="0" unique_id=472613611]
 sprite_frames = SubResource("SpriteFrames_l7g7l")
+
+[node name="PhysicsShape" parent="." index="1" unique_id=1462793022]
+shape = SubResource("RectangleShape2D_bi0dy")
 
 [node name="HitboxShape" parent="Hitbox" parent_id_path=PackedInt32Array(1147636964) index="0" unique_id=545986083]
 shape = SubResource("RectangleShape2D_jruf5")

@@ -23,7 +23,3 @@ disabled = true
 
 [node name="Hitbox Shape" type="CollisionShape2D" parent="Hitbox" unique_id=1057562953]
 shape = SubResource("RectangleShape2D_krwe7")
-
-[node name="Presence" type="VisibleOnScreenNotifier2D" parent="." unique_id=2058447719]
-
-[connection signal="screen_exited" from="Presence" to="." method="_on_presence_screen_exited"]

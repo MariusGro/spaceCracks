@@ -18,12 +18,16 @@ func custom_physics_process(delta: float) -> void:
 		fire()
 
 
+ ## Overwritten because some physics-processes may still run.
+func defeated() -> void:
+	call_deferred("load_game_over_screen")
+
+
 func custom_damage_behavior(damage: int) -> void:
 	emit_signal("triggerShake", damage)
 	var damage_intensity: float = float(damage) / float(max_health)
 	Input.start_joy_vibration(0, 0.0, damage_intensity * 2, damage_intensity)
-	if health <= 0:
-		call_deferred("load_game_over_screen") # Because some physics-processes may still run
+
 
 func load_game_over_screen():
 	get_tree().change_scene_to_file("res://Scenes/Menus/game_over_screen.tscn")

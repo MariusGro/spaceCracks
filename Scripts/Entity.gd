@@ -9,6 +9,11 @@ class_name Entity
 @export var damage_color: Color = Color.WHITE
 @export var harmful_groups: Dictionary[String, int] = {}
 
+## Should be managed by something else than the entity class itself...
+## WARNING: This function has a nondependent copy in the Laser-Script.
+@export var death_radius: int = 512
+@export var death_radius_tolerance: int = 32
+
 @onready var health_bar: HealthBar = $HealthBar
 @onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
 
@@ -20,6 +25,8 @@ func _ready() -> void:
 
 
 func _process(delta: float) -> void:
+	if entity_is_in_death_zone():
+		defeated()
 	update_health_bar()
 	custom_process(delta)
 
@@ -47,15 +54,23 @@ func custom_physics_process(_delta: float) -> void:
 	pass
 
 
+func entity_is_in_death_zone() -> bool:
+	var death_zone: int = death_radius + death_radius_tolerance
+	return abs(position.x) > death_zone or abs(position.y) > death_zone
+
+
 func update_health_bar() -> void:
 	if health != max_health:
 		health_bar.visible = true
 		health_bar.setHealth(health, max_health)
 		if health <= 0:
-			print(name + " has been destroyed") # Is not triggered by the player! (game-over-screen)
-			queue_free()
+			defeated()
 	else:
 		health_bar.visible = false
+
+
+func defeated() -> void:
+	queue_free()
 
 
 ## This function was written by AI. It does a flash effect on the calling node.
