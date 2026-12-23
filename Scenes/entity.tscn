@@ -6,7 +6,7 @@
 [node name="Entity" type="CharacterBody2D" unique_id=1117742302]
 script = ExtResource("1_hsfu5")
 
-[node name="Sprite" type="Sprite2D" parent="." unique_id=215809688]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=472613611]
 
 [node name="PhysicsShape" type="CollisionShape2D" parent="." unique_id=1462793022]
 disabled = true

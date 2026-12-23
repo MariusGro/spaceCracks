@@ -69,7 +69,7 @@ region = Rect2(64, 96, 32, 32)
 atlas = ExtResource("2_rvlwq")
 region = Rect2(96, 96, 32, 32)
 
-[sub_resource type="SpriteFrames" id="SpriteFrames_eehlu"]
+[sub_resource type="SpriteFrames" id="SpriteFrames_l7g7l"]
 animations = [{
 "frames": [{
 "duration": 1.0,
@@ -128,20 +128,20 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_jruf5"]
 size = Vector2(12, 12)
 
-[node name="Asteroid" unique_id=1117742302 instance=ExtResource("1_0tomg")]
+[node name="Asteroid" unique_id=1117742302 groups=["Asteroid"] instance=ExtResource("1_0tomg")]
 script = ExtResource("2_bi0dy")
 damage_color = Color(3.17, 3.294, 3.008, 1)
 harmful_groups = Dictionary[String, int]({
 "Player_projectile": 1
 })
 
-[node name="AnimatedSprite" type="AnimatedSprite2D" parent="." index="1" unique_id=1904340674]
-sprite_frames = SubResource("SpriteFrames_eehlu")
+[node name="AnimatedSprite2D" parent="." index="0" unique_id=472613611]
+sprite_frames = SubResource("SpriteFrames_l7g7l")
 
 [node name="HitboxShape" parent="Hitbox" parent_id_path=PackedInt32Array(1147636964) index="0" unique_id=545986083]
 shape = SubResource("RectangleShape2D_jruf5")
 
-[node name="HealthBar" parent="." index="4" unique_id=1530227510]
+[node name="HealthBar" parent="." index="3" unique_id=1530227510]
 offset_top = -34.0
 offset_bottom = -2.0
 texture_progress = ExtResource("3_rvlwq")

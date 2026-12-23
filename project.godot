@@ -31,6 +31,8 @@ Player_projectile=""
 Enemy_projectile=""
 Enemy=""
 Projectile=""
+Asteroid=""
+Player=""
 
 [input]
 

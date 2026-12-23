@@ -6,30 +6,45 @@
 [ext_resource type="Script" uid="uid://cqmtblv7uyu60" path="res://Scripts/Player.gd" id="2_vgqql"]
 [ext_resource type="Texture2D" uid="uid://dn13o1yb38lme" path="res://Art/GUI/ProgressBar/fill_green.png" id="5_x3wgy"]
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_fkybt"]
+atlas = ExtResource("2_6t5aa")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_bi0dy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fkybt")
+}],
+"loop": 0,
+"name": &"default",
+"speed": 5.0
+}]
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_287tu"]
 size = Vector2(6, 22)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0830c"]
 size = Vector2(6, 22)
 
-[node name="Player" unique_id=1117742302 instance=ExtResource("1_vgqql")]
+[node name="Player" unique_id=1117742302 groups=["Player"] instance=ExtResource("1_vgqql")]
 script = ExtResource("2_vgqql")
 acceleration = 5.0
 friction = 5.0
-max_health = 100
-speed = 150
 projectile_speed = 400
 projectile_sprite = ExtResource("2_fkybt")
 projectile_group = "Player_projectile"
 projectile_direction = Vector2(0, -1)
+speed = 200
 damage_color = Color(0.9019608, 0.27058825, 0.22352941, 1)
 harmful_groups = Dictionary[String, int]({
-"Enemy": 10,
+"Asteroid": 3,
+"Enemy": 5,
 "Enemy_projectile": 1
 })
 
-[node name="Sprite" parent="." index="0" unique_id=215809688]
-texture = ExtResource("2_6t5aa")
+[node name="AnimatedSprite2D" parent="." index="0" unique_id=472613611]
+sprite_frames = SubResource("SpriteFrames_bi0dy")
 
 [node name="PhysicsShape" parent="." index="1" unique_id=1462793022]
 position = Vector2(0, 1)

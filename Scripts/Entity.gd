@@ -10,10 +10,12 @@ class_name Entity
 @export var harmful_groups: Dictionary[String, int] = {}
 
 @onready var health_bar: HealthBar = $HealthBar
+@onready var animated_sprite_2d: AnimatedSprite2D = $AnimatedSprite2D
 
 var health: int = 1
 func _ready() -> void:
 	health = max_health
+	#print(name + " has " + str(max_health) + " max health.")
 	custom_ready_behavior()
 
 
@@ -63,13 +65,13 @@ func flash(times: int, flash_time: float, color: Color) -> void:
 	
 	for i in times:
 		tween.tween_property(
-			$Sprite,
+			animated_sprite_2d,
 			"modulate",
 			color,
 			flash_time
 		)
 		tween.tween_property(
-			$Sprite,
+			animated_sprite_2d,
 			"modulate",
 			Color.WHITE,
 			flash_time
@@ -89,5 +91,6 @@ func _on_hitbox_area_entered(area: Area2D) -> void:
 				area.get_parent().queue_free()
 			var damage: int = harmful_groups[damage_type]
 			health -= damage
+			#print(name + " took " + str(damage) + " damage from " + damage_type)
 			flash(damage, 0.05, damage_color)
 			custom_damage_behavior(damage)

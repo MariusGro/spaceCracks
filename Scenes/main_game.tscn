@@ -132,11 +132,6 @@ animations = [{
 [node name="Player" parent="." unique_id=1117742302 instance=ExtResource("2_pu3va")]
 unique_name_in_owner = true
 fire_interval = 0.2
-max_health = 10
-harmful_groups = Dictionary[String, int]({
-"Enemy": 5,
-"Enemy_projectile": 2
-})
 
 [node name="Camera" type="Camera2D" parent="Player" unique_id=1210366096]
 position = Vector2(0, -100)
@@ -155,8 +150,6 @@ enemy_mode = 3
 patrol_radius = 300
 target_offset = Vector2(25, -150)
 projectile_speed = 150
-max_health = 20
-speed = 50
 
 [node name="Enemy2" parent="." unique_id=1205610921 instance=ExtResource("5_mgc0q")]
 position = Vector2(-64, -130)
@@ -165,8 +158,6 @@ patrol_radius = 300
 target_offset = Vector2(0, -150)
 fire_interval = 0.5
 projectile_speed = 150
-max_health = 20
-speed = 50
 
 [node name="Enemy3" parent="." unique_id=824229176 instance=ExtResource("5_mgc0q")]
 position = Vector2(-158, -67)
@@ -174,8 +165,6 @@ enemy_mode = 3
 patrol_radius = 300
 target_offset = Vector2(-25, -150)
 projectile_speed = 150
-max_health = 20
-speed = 50
 
 [node name="Enemy4" parent="." unique_id=651116879 instance=ExtResource("5_mgc0q")]
 position = Vector2(208, -48)
@@ -189,8 +178,6 @@ position = Vector2(0, -230)
 enemy_mode = 1
 patrol_radius = 250
 fire_interval = 0.5
-max_health = 20
-speed = 50
 
 [node name="PauseMenu" parent="." unique_id=115891806 instance=ExtResource("6_bb2iq")]
 
@@ -211,3 +198,18 @@ metadata/_edit_lock_ = true
 
 [node name="Asteroid" parent="." unique_id=1677613897 instance=ExtResource("6_18r40")]
 position = Vector2(-29, -17)
+
+[node name="Asteroid2" parent="." unique_id=2135855891 instance=ExtResource("6_18r40")]
+position = Vector2(91, 0)
+
+[node name="Asteroid3" parent="." unique_id=849338080 instance=ExtResource("6_18r40")]
+position = Vector2(-102, 80)
+
+[node name="Asteroid4" parent="." unique_id=1212033426 instance=ExtResource("6_18r40")]
+position = Vector2(160, 141)
+
+[node name="Asteroid5" parent="." unique_id=1859498463 instance=ExtResource("6_18r40")]
+position = Vector2(-33, 159)
+
+[node name="Asteroid6" parent="." unique_id=1092215599 instance=ExtResource("6_18r40")]
+position = Vector2(70, 98)
